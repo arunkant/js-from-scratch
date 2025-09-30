@@ -23,6 +23,19 @@ module.exports = {
                     loader: 'babel-loader',
                 },
             },
+            // -- CSS RULE
+            {
+                test: /\.css$/,
+                // Loaders are applied from right to left?
+                // css-loader turns css in JS
+                // style-loader takes the js and injects it into the DOM
+                use: ['style-loader', 'css-loader'],
+            },
+            // -- Assets rules (for images/fonts etc) --
+            {
+                test: /\.(png|svg|jpg|jpeg|gif)$/i,
+                type: 'asset/resource', // use webpack built-in asset module
+            },
         ],
     },
 
