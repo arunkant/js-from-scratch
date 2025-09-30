@@ -1,21 +1,17 @@
 import './style.css';
 import Logo from './logo.png';
 
-const greet = (name) => {
-    return `Hello ${name}! This was transpiled and bundled`;
-};
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import App from './App';
 
 document.addEventListener('DOMContentLoaded', () => {
-    const appElement = document.getElementById("app");
-    if (appElement) {
-        const img = document.createElement('img');
-        img.src = Logo;
-        img.width = 100;
-        img.alt = 'Sample logo for starter project';
-        appElement.appendChild(img);
-        appElement.innerHTML += `<p>${greet('Modern JS')}</p>`;
-    }
-    console.log(greet('Developer'));
+    const container = document.getElementById("app");
+    const root = ReactDOM.createRoot(container); // Create react root using react 18+ style
+    root.render(
+        <React.StrictMode>
+            <App title="Hello from React component" />
+        </React.StrictMode>
+    );
+    console.log("React app is mounted.");
 });
-
-export default greet

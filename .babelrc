@@ -1,5 +1,13 @@
 {
     "presets": [
-        ["@babel/preset-env", { "targets": "defaults" }]
+        [
+            "@babel/preset-env",
+            {
+                "targets": "defaults"
+            }
+        ],
+        // --- NEW: Add the React preset ---
+        "@babel/preset-react",
+        // ---------------------------------
     ]
 }

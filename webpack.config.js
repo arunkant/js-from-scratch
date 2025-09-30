@@ -17,7 +17,7 @@ module.exports = {
         rules: [
             {
                 // test for js or jsx files
-                test: /\.js$/,
+                test: /\.(js|jsx)$/,
                 exclude: /node_modules/,
                 use: {
                     loader: 'babel-loader',
@@ -37,6 +37,11 @@ module.exports = {
                 type: 'asset/resource', // use webpack built-in asset module
             },
         ],
+    },
+
+    // Resolve allow to import file without specifying extension
+    resolve: {
+        extensions: ['.js', '.jsx'],
     },
 
     devServer: {
