@@ -1,1 +1,0 @@
-(()=>{"use strict";const e=e=>`Hello ${e}! This was transpiled and bundled`;document.addEventListener("DOMContentLoaded",()=>{const n=document.getElementById("app");n&&(n.innerHTML=`<p>${e("Modern JS")}</p>`),console.log(e("Developer"))})})();
